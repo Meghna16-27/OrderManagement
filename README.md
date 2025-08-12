@@ -4,7 +4,6 @@ Full-Stack Application | Node.js + React.js + AWS
 ![Node.js](https://img.shields.io/badge/Backend-Node.js-green?logo=node.js)
 ![React.js](https://img.shields.io/badge/Frontend-React.js-61DAFB?logo=react)
 ![AWS](https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws)
-![License](https://img.shields.io/badge/License-MIT-blue)
 
 A full-stack application to manage customer orders with AWS integration.  
 The backend uses **Node.js + Express** with **DynamoDB**, **S3**, and **SNS**.  
@@ -24,9 +23,7 @@ The frontend uses **React.js** for a clean, responsive interface.
   - [Pages](#pages)
   - [UI Features](#ui-features)
   - [Frontend Setup](#frontend-setup)
-- [Run the Project](#-run-the-project)
-- [Environment Variables](#-environment-variables)
-- [License](#-license)
+
 
 ---
 
