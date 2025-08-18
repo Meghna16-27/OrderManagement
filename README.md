@@ -78,3 +78,49 @@ The frontend uses **React.js** for a clean, responsive interface.
 cd backend
 npm install
 npm start
+
+
+GitHub installation
+
+Open VS-Code
+Open your project
+Now minimize the vs-code and go to the link
+https://git-scm.com/downloads
+Select windows 64 bit
+Download will automatically start
+Install it
+Now maximize vs-code, don't run the project
+go to new terminal
+git --version
+See, what is your git version.
+After seeing the version, go to https://github.com/new
+Create new repository, give name.
+Click create repository.
+Named the repository.
+Go to vs-code
+Create a file named .gitignore
+paste the following lines into the file
+node_modules/
+.env
+.DS_Store
+.vscode/
+Now create README.md, and paste the following
+# Event Management MERN App
+
+This is a full-stack event management app built using React (frontend), Node.js + Express (backend), and MongoDB (database).
+
+Now go to terminal and type
+git init
+enter
+git add .
+git commit -m "Added all project files"
+git push -u origin main 
+enter
+git commit -m "Initial commit with .gitignore and README"
+enter
+git remote add origin https://github.com/yourusername/your-repo-name.git
+enter
+git branch -M main
+git push -u origin main
+enter
+Git#@Amar225
